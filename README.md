@@ -3,6 +3,14 @@
 An unofficial Flutter companion app for the Bajaj Pulsar NS400Z. It talks to the
 instrument cluster over Bluetooth LE. Android is the supported platform.
 
+## Screenshots
+
+| Ride | Bike | Service | History |
+|---|---|---|---|
+| <img src="docs/screenshots/ride.png" width="200" alt="Speed, directions and trip"> | <img src="docs/screenshots/bike.png" width="200" alt="What the cluster shows"> | <img src="docs/screenshots/service.png" width="200" alt="Service reminders"> | <img src="docs/screenshots/history.png" width="200" alt="Ride history"> |
+
+All data shown is made up.
+
 ## Features
 
 - Calls, music, alerts and phone status on the cluster
