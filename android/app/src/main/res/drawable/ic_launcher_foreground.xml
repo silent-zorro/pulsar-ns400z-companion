@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Speedometer: 240-degree dial, needle, hub. Drawn inside the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M34.95,67 A22,22 0 1,1 73.05,67"
+        android:strokeColor="#0D0E11" android:strokeWidth="6.5"
+        android:strokeLineCap="round" android:fillColor="#00000000" />
+    <path android:pathData="M54,56 L67.5,42.5"
+        android:strokeColor="#0D0E11" android:strokeWidth="5"
+        android:strokeLineCap="round" android:fillColor="#00000000" />
+    <path android:pathData="M54,56 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0"
+        android:fillColor="#0D0E11" />
+    <path android:pathData="M46,76 L62,76"
+        android:strokeColor="#0D0E11" android:strokeWidth="4"
+        android:strokeLineCap="round" android:fillColor="#00000000" />
+</vector>
